@@ -133,6 +133,17 @@ export async function handleFieldOperations(
 		}
 
 		if (updateFields.enumValues !== undefined) {
+			// Streak replaces the options with this list, so an empty list would delete every
+			// option and clear the field on every box that uses it
+			const dropdownValues = toStringList(updateFields.enumValues);
+			if (dropdownValues.length === 0) {
+				throw new NodeOperationError(
+					this.getNode(),
+					'Dropdown Values is empty. Add at least one value, or remove the Dropdown Values option to leave the options unchanged.',
+					{ itemIndex },
+				);
+			}
+
 			const field = (await streakApiRequest(
 				this,
 				'GET',
@@ -151,7 +162,7 @@ export async function handleFieldOperations(
 			// name keeps its key, so boxes that already use it keep their value.
 			const existing = field.dropdownSettings?.items || [];
 			body.dropdownSettings = {
-				items: toStringList(updateFields.enumValues).map((name) => {
+				items: dropdownValues.map((name) => {
 					const match = existing.find((item) => item.name.toLowerCase() === name.toLowerCase());
 					return match ? { key: match.key, name } : { name };
 				}),

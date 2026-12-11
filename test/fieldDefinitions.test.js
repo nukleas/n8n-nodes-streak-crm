@@ -74,6 +74,19 @@ test('updateField rejects Dropdown Values on a field that is not a dropdown', as
 	assert.equal(context.calls.length, 1);
 });
 
+for (const [label, enumValues] of [
+	['an empty string', ''],
+	['an empty list', []],
+	['only blank entries', ['', '  ']],
+]) {
+	test(`updateField rejects Dropdown Values that are ${label}, without calling Streak`, async () => {
+		const context = createContext({ ...pipeline, fieldKey: '1001', updateFields: { enumValues } }, []);
+
+		await assert.rejects(handleFieldOperations.call(context, 'updateField', 0), /Dropdown Values is empty/);
+		assert.equal(context.calls.length, 0);
+	});
+}
+
 test('updateField with only a name sends just the name, without looking up the field', async () => {
 	const context = createContext({ ...pipeline, fieldKey: '1001', updateFields: { name: 'Stage notes' } }, [{ key: '1001' }]);
 
