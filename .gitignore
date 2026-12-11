@@ -1,2 +1,16 @@
 dist
 node_modules
+
+# Local secrets and session files
+.env
+cookies.txt
+
+# OS and tool artifacts
+.DS_Store
+.playwright-mcp/
+
+# Local planning notes
+.plans/
+
+# This project uses pnpm (pnpm-lock.yaml)
+package-lock.json
