@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-streak-crm",
-	"version": "1.3.0",
+	"version": "2.0.0",
 	"description": "n8n node to connect with Streak CRM API and automate CRM workflows",
 	"keywords": [
 		"n8n-community-node-package"
