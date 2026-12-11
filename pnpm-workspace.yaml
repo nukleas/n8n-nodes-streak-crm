@@ -1,0 +1,4 @@
+# Makes this project its own pnpm workspace root, so pnpm doesn't pick up a
+# pnpm-workspace.yaml from a parent directory (such as the home folder).
+packages:
+  - '.'
