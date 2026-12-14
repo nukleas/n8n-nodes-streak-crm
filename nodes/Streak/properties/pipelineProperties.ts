@@ -15,19 +15,19 @@ export const pipelineProperties: INodeProperties[] = [
 		default: 'listAllPipelines',
 		options: [
 			{
-				name: 'Create Pipeline',
+				name: 'Create',
 				value: 'createPipeline',
 				description: 'Creates a new pipeline',
 				action: 'Create a pipeline',
 			},
 			{
-				name: 'Delete Pipeline',
+				name: 'Delete',
 				value: 'deletePipeline',
 				description: 'Deletes a pipeline',
 				action: 'Delete a pipeline',
 			},
 			{
-				name: 'Get Pipeline',
+				name: 'Get',
 				value: 'getPipeline',
 				description: 'Gets a specific pipeline by its key',
 				action: 'Get a pipeline',
@@ -46,7 +46,7 @@ export const pipelineProperties: INodeProperties[] = [
 				action: 'Move boxes between pipelines',
 			},
 			{
-				name: 'Update Pipeline',
+				name: 'Update',
 				value: 'updatePipeline',
 				description: 'Updates an existing pipeline',
 				action: 'Update a pipeline',

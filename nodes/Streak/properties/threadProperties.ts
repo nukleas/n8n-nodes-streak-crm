@@ -21,7 +21,7 @@ export const threadProperties: INodeProperties[] = [
 				action: 'Add a thread to a box',
 			},
 			{
-				name: 'Get Thread',
+				name: 'Get',
 				value: 'getThread',
 				description: 'Gets a specific email thread',
 				action: 'Get a thread',
@@ -39,7 +39,7 @@ export const threadProperties: INodeProperties[] = [
 				action: 'List threads in a box',
 			},
 			{
-				name: 'Remove Thread',
+				name: 'Remove',
 				value: 'removeThread',
 				description: 'Removes an email thread from a box',
 				action: 'Remove a thread',

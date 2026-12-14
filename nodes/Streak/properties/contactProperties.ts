@@ -15,25 +15,25 @@ export const contactProperties: INodeProperties[] = [
 		default: 'getContact',
 		options: [
 			{
-				name: 'Get Contact',
+				name: 'Get',
 				value: 'getContact',
 				description: 'Gets a specific contact',
 				action: 'Get a contact',
 			},
 			{
-				name: 'Create Contact',
+				name: 'Create',
 				value: 'createContact',
 				description: 'Creates a new contact',
 				action: 'Create a contact',
 			},
 			{
-				name: 'Update Contact',
+				name: 'Update',
 				value: 'updateContact',
 				description: 'Updates an existing contact',
 				action: 'Update a contact',
 			},
 			{
-				name: 'Delete Contact',
+				name: 'Delete',
 				value: 'deleteContact',
 				description: 'Deletes a contact',
 				action: 'Delete a contact',

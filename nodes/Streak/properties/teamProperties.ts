@@ -21,7 +21,7 @@ export const teamProperties: INodeProperties[] = [
 				action: 'Get my teams',
 			},
 			{
-				name: 'Get Team',
+				name: 'Get',
 				value: 'getTeam',
 				description: 'Get information about a specific team',
 				action: 'Get a team',

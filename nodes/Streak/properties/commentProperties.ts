@@ -15,25 +15,25 @@ export const commentProperties: INodeProperties[] = [
 		default: 'listCommentsInBox',
 		options: [
 			{
-				name: 'Create Comment',
+				name: 'Create',
 				value: 'createComment',
 				description: 'Creates a new comment on a box',
 				action: 'Create a comment',
 			},
 			{
-				name: 'Delete Comment',
+				name: 'Delete',
 				value: 'deleteComment',
 				description: 'Deletes a comment',
 				action: 'Delete a comment',
 			},
 			{
-				name: 'Edit Comment',
+				name: 'Edit',
 				value: 'editComment',
 				description: 'Edits an existing comment',
 				action: 'Edit a comment',
 			},
 			{
-				name: 'Get Comment',
+				name: 'Get',
 				value: 'getComment',
 				description: 'Gets a specific comment',
 				action: 'Get a comment',

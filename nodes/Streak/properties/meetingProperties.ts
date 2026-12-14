@@ -15,25 +15,25 @@ export const meetingProperties: INodeProperties[] = [
 		default: 'listMeetingsInBox',
 		options: [
 			{
-				name: 'Create Meeting',
+				name: 'Create',
 				value: 'createMeeting',
 				description: 'Creates a new meeting or call log for a box',
 				action: 'Create a meeting',
 			},
 			{
-				name: 'Delete Meeting',
+				name: 'Delete',
 				value: 'deleteMeeting',
 				description: 'Deletes a meeting',
 				action: 'Delete a meeting',
 			},
 			{
-				name: 'Edit Meeting',
+				name: 'Edit',
 				value: 'editMeeting',
 				description: 'Edits an existing meeting',
 				action: 'Edit a meeting',
 			},
 			{
-				name: 'Get Meeting',
+				name: 'Get',
 				value: 'getMeeting',
 				description: 'Gets a single meeting by key',
 				action: 'Get a meeting',

@@ -21,13 +21,13 @@ export const fieldProperties: INodeProperties[] = [
 				action: 'Create a field in a pipeline',
 			},
 			{
-				name: 'Delete Field',
+				name: 'Delete',
 				value: 'deleteField',
 				description: 'Deletes a field',
 				action: 'Delete a field',
 			},
 			{
-				name: 'Get Field',
+				name: 'Get',
 				value: 'getField',
 				description: 'Gets a specific field by its key',
 				action: 'Get a field',
@@ -51,7 +51,7 @@ export const fieldProperties: INodeProperties[] = [
 				action: 'List fields in a pipeline',
 			},
 			{
-				name: 'Update Field',
+				name: 'Update',
 				value: 'updateField',
 				description: 'Updates an existing field',
 				action: 'Update a field',

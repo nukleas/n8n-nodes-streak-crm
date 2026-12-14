@@ -15,31 +15,31 @@ export const snippetProperties: INodeProperties[] = [
 		default: 'listSnippets',
 		options: [
 			{
-				name: 'Create Snippet',
+				name: 'Create',
 				value: 'createSnippet',
 				description: 'Creates a new snippet',
 				action: 'Create a snippet',
 			},
 			{
-				name: 'Delete Snippet',
+				name: 'Delete',
 				value: 'deleteSnippet',
 				description: 'Deletes a snippet',
 				action: 'Delete a snippet',
 			},
 			{
-				name: 'Edit Snippet',
+				name: 'Edit',
 				value: 'editSnippet',
 				description: 'Edits an existing snippet',
 				action: 'Edit a snippet',
 			},
 			{
-				name: 'Get Snippet',
+				name: 'Get',
 				value: 'getSnippet',
 				description: 'Gets a specific snippet',
 				action: 'Get a snippet',
 			},
 			{
-				name: 'List Snippets',
+				name: 'List',
 				value: 'listSnippets',
 				description: 'Lists all snippets for the current user',
 				action: 'List snippets',

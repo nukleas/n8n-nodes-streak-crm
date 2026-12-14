@@ -21,13 +21,13 @@ export const taskProperties: INodeProperties[] = [
 				action: 'Create a task in a box',
 			},
 			{
-				name: 'Delete Task',
+				name: 'Delete',
 				value: 'deleteTask',
 				description: 'Deletes a task',
 				action: 'Delete a task',
 			},
 			{
-				name: 'Get Task',
+				name: 'Get',
 				value: 'getTask',
 				description: 'Gets a specific task',
 				action: 'Get a task',
@@ -39,7 +39,7 @@ export const taskProperties: INodeProperties[] = [
 				action: 'Get tasks in a box',
 			},
 			{
-				name: 'Update Task',
+				name: 'Update',
 				value: 'updateTask',
 				description: 'Updates an existing task',
 				action: 'Update a task',

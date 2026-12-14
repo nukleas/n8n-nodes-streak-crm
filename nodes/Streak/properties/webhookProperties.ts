@@ -17,25 +17,25 @@ export const webhookProperties: INodeProperties[] = [
 		default: 'listWebhooks',
 		options: [
 			{
-				name: 'Create Webhook',
+				name: 'Create',
 				value: 'createWebhook',
 				description: 'Creates a new webhook',
 				action: 'Create a webhook',
 			},
 			{
-				name: 'Delete Webhook',
+				name: 'Delete',
 				value: 'deleteWebhook',
 				description: 'Deletes a webhook',
 				action: 'Delete a webhook',
 			},
 			{
-				name: 'Get Webhook',
+				name: 'Get',
 				value: 'getWebhook',
 				description: 'Gets a specific webhook',
 				action: 'Get a webhook',
 			},
 			{
-				name: 'List Webhooks',
+				name: 'List',
 				value: 'listWebhooks',
 				description: 'Lists all webhooks for a pipeline or team',
 				action: 'List webhooks',

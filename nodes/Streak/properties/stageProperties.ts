@@ -21,13 +21,13 @@ export const stageProperties: INodeProperties[] = [
 				action: 'Create a stage in a pipeline',
 			},
 			{
-				name: 'Delete Stage',
+				name: 'Delete',
 				value: 'deleteStage',
 				description: 'Deletes a stage',
 				action: 'Delete a stage',
 			},
 			{
-				name: 'Get Stage',
+				name: 'Get',
 				value: 'getStage',
 				description: 'Gets a specific stage by its key',
 				action: 'Get a stage',
@@ -39,7 +39,7 @@ export const stageProperties: INodeProperties[] = [
 				action: 'List stages in a pipeline',
 			},
 			{
-				name: 'Update Stage',
+				name: 'Update',
 				value: 'updateStage',
 				description: 'Updates an existing stage',
 				action: 'Update a stage',
