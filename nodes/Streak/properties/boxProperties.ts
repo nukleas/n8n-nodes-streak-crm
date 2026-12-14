@@ -21,13 +21,13 @@ export const boxProperties: INodeProperties[] = [
 				action: 'Create a box in a pipeline',
 			},
 			{
-				name: 'Delete Box',
+				name: 'Delete',
 				value: 'deleteBox',
 				description: 'Deletes a box',
 				action: 'Delete a box',
 			},
 			{
-				name: 'Get Box',
+				name: 'Get',
 				value: 'getBox',
 				description: 'Gets a specific box by its key',
 				action: 'Get a box',
@@ -51,7 +51,7 @@ export const boxProperties: INodeProperties[] = [
 				action: 'Get all boxes in a pipeline',
 			},
 			{
-				name: 'Update Box',
+				name: 'Update',
 				value: 'updateBox',
 				description: 'Updates an existing box',
 				action: 'Update a box',
@@ -338,7 +338,7 @@ export const boxProperties: INodeProperties[] = [
 				default: [],
 				description:
 					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
-				hint: 'Emails of team members with access to the pipeline. Replaces all current assignees, so include existing ones to keep them.',
+				hint: 'Team members with pipeline access. Replaces all current assignees, so include any you want to keep.',
 				typeOptions: {
 					loadOptionsMethod: 'getTeamMemberEmailOptions',
 				},
@@ -367,7 +367,7 @@ export const boxProperties: INodeProperties[] = [
 				default: [],
 				description:
 					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
-				hint: 'Emails of team members with access to the pipeline. Replaces all current assignees, so include existing ones to keep them.',
+				hint: 'Team members with pipeline access. Replaces all current assignees, so include any you want to keep.',
 				typeOptions: {
 					loadOptionsMethod: 'getTeamMemberEmailOptions',
 				},

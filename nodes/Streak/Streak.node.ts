@@ -48,7 +48,7 @@ export class Streak implements INodeType {
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
 		description: 'Streak CRM Node',
-		icon: 'file:streak.svg',
+		icon: { light: 'file:streak.svg', dark: 'file:streak.dark.svg' },
 		defaults: {
 			name: 'Streak',
 		},

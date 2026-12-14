@@ -9,7 +9,10 @@ export class StreakApi implements ICredentialType {
 	name = 'streakApi';
 	displayName = 'Streak API';
 	documentationUrl = 'https://streak.readme.io/docs/authentication';
-	icon = 'file:../nodes/Streak/streak.svg' as const;
+	icon = {
+		light: 'file:../nodes/Streak/streak.svg',
+		dark: 'file:../nodes/Streak/streak.dark.svg',
+	} as const;
 	properties: INodeProperties[] = [
 		{
 			displayName: 'API Key',

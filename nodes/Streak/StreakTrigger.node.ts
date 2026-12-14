@@ -26,7 +26,7 @@ export class StreakTrigger implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Streak Trigger',
 		name: 'streakTrigger',
-		icon: 'file:streak.svg',
+		icon: { light: 'file:streak.svg', dark: 'file:streak.dark.svg' },
 		group: ['trigger'],
 		version: 1,
 		subtitle: '={{$parameter["event"]}}',
@@ -61,6 +61,7 @@ export class StreakTrigger implements INodeType {
 					{ name: 'Team', value: 'team' },
 				],
 				default: 'pipeline',
+				required: true,
 				description: 'Whether to scope the webhook to a pipeline or a team',
 			},
 			{
