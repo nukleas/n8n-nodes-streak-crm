@@ -17,6 +17,11 @@ import {
 	webhookScopeMismatch,
 } from './properties/webhookEvents';
 
+// Debt: n8n's review scanner (@n8n/eslint-plugin-community-nodes 1.6.1) forbids usableAsTool on
+// trigger nodes, but the plugin bundled with @n8n/node-cli up to 1.5.x requires it on every node.
+// The scanner ignores inline disables and enforces its own rule; this only silences the older local
+// rule. Remove it once a stable @n8n/node-cli ships @n8n/eslint-plugin-community-nodes 1.6 or later.
+// eslint-disable-next-line @n8n/community-nodes/node-usable-as-tool
 export class StreakTrigger implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Streak Trigger',
@@ -29,7 +34,6 @@ export class StreakTrigger implements INodeType {
 		defaults: {
 			name: 'Streak Trigger',
 		},
-		usableAsTool: true,
 		inputs: [],
 		outputs: [NodeConnectionTypes.Main],
 		credentials: [

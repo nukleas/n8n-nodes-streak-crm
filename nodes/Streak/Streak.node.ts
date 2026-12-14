@@ -4,8 +4,9 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IDataObject,
+	JsonObject,
 } from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
 
 // Import the methods
 import { loadOptions, listSearch } from './methods/loadOptions';
@@ -45,6 +46,7 @@ export class Streak implements INodeType {
 		name: 'streak',
 		group: ['transform'],
 		version: 1,
+		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
 		description: 'Streak CRM Node',
 		icon: 'file:streak.svg',
 		defaults: {
@@ -152,7 +154,12 @@ export class Streak implements INodeType {
 					returnData.push(...executionErrorData);
 					continue;
 				}
-				throw error;
+				// Both constructors return an error of their own type unchanged, so API errors keep
+				// their HTTP details and anything unexpected is reported against this item
+				if (error instanceof NodeApiError) {
+					throw new NodeApiError(this.getNode(), error as unknown as JsonObject);
+				}
+				throw new NodeOperationError(this.getNode(), error as Error, { itemIndex });
 			}
 		}
 

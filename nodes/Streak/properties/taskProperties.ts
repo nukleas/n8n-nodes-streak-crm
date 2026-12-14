@@ -168,8 +168,9 @@ export const taskProperties: INodeProperties[] = [
 				name: 'assignees',
 				type: 'multiOptions',
 				default: [],
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-dynamic-multi-options
-				description: 'Select team members or use an expression to set emails programmatically',
+				description:
+					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+				hint: 'Emails of the team members to assign',
 				typeOptions: {
 					loadOptionsMethod: 'getTeamMemberEmailOptions',
 				},
@@ -196,8 +197,9 @@ export const taskProperties: INodeProperties[] = [
 				name: 'assignees',
 				type: 'multiOptions',
 				default: [],
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-dynamic-multi-options
-				description: 'Select team members or use an expression to set emails programmatically',
+				description:
+					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+				hint: 'Emails of the team members to assign',
 				typeOptions: {
 					loadOptionsMethod: 'getTeamMemberEmailOptions',
 				},
